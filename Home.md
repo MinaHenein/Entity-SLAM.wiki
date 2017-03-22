@@ -1,8 +1,9 @@
 Welcome to the Entity-SLAM wiki!
 
-No Added Information       |  Planar and Angular Information Added
+NoI*       |  PAI*
 :-------------------------:|:-------------------------:
 ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/cityNoC.png)  |  ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/cityC.png)
+* NoI: without added information, PAI: planar & angular information added.
 
 ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_24.png)
 
