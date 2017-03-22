@@ -3,8 +3,3 @@
 ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_3.png
 ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_4.png
 ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_5.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_6.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_7.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_8.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_9.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_10.png
