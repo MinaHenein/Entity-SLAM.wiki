@@ -1,6 +1,8 @@
 Welcome to the Entity-SLAM wiki!
 
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/CityNoC.png)  |  ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/CityC.png)
+No Added Information       |  Planarity Information Added
+:-------------------------:|:-------------------------:
+![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/cityNoC.png)  |  ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/cityC.png)
 
 ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_24.png)
 
