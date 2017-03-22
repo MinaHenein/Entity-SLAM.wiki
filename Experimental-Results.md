@@ -1,1 +1,1 @@
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures)
+![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/.)
