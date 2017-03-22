@@ -8,13 +8,3 @@
 ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_8.png
 ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_9.png
 ![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_10.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_11.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_12.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_13.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_14.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_15.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_16.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_17.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_18.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_19.png
-![](https://github.com/MinaHenein/Entity-SLAM/blob/master/Figures/Trial_20.png
